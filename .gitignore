@@ -1,0 +1,11 @@
+# Build logs (may contain credentials)
+.drift/logs/
+
+# Xcode
+*.xcuserdata
+xcuserdata/
+DerivedData/
+build/
+
+# macOS
+.DS_Store

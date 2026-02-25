@@ -1,6 +1,0 @@
-Error: cannot detect project type. Use --type ios|web.
-=== iOS Build: johnenthonyevans/local-impact PR#1 ===
-Credentials: API Key 2H2TFGP8SZ, key file found
-Scheme: LocalImpact
-Error: could not detect DEVELOPMENT_TEAM from project.pbxproj
-Build FAILED in 4s (exit=1)
