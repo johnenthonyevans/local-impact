@@ -1,0 +1,20 @@
+name: LocalImpact
+options:
+  bundleIdPrefix: com.localimpact
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+targets:
+  LocalImpact:
+    type: application
+    platform: iOS
+    sources:
+      - path: LocalImpact
+        type: group
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.localimpact.app
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_FILE: LocalImpact/Info.plist
+        SWIFT_EMIT_LOC_STRINGS: YES
+        ENABLE_PREVIEWS: YES
