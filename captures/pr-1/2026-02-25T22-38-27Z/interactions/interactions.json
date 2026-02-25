@@ -1,0 +1,92 @@
+[
+  {
+    "cursor_x" : 0.154,
+    "cursor_y" : 0.217,
+    "file" : "interaction-1-00m01s000.png",
+    "index" : 1,
+    "timestamp" : 1,
+    "timestamp_ms" : 1000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.33400000000000002,
+    "cursor_y" : 0.223,
+    "file" : "interaction-2-00m01s000.png",
+    "index" : 2,
+    "timestamp" : 1,
+    "timestamp_ms" : 1000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.46899999999999997,
+    "cursor_y" : 0.224,
+    "file" : "interaction-3-00m02s000.png",
+    "index" : 3,
+    "timestamp" : 2,
+    "timestamp_ms" : 2000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.627,
+    "cursor_y" : 0.22700000000000001,
+    "file" : "interaction-4-00m03s000.png",
+    "index" : 4,
+    "timestamp" : 3,
+    "timestamp_ms" : 3000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.79500000000000004,
+    "cursor_y" : 0.222,
+    "file" : "interaction-5-00m04s000.png",
+    "index" : 5,
+    "timestamp" : 4,
+    "timestamp_ms" : 4000,
+    "trigger" : "click"
+  },
+  {
+    "cursor_x" : 0.34899999999999998,
+    "cursor_y" : 1,
+    "file" : "interaction-6-00m09s000.png",
+    "index" : 6,
+    "timestamp" : 9,
+    "timestamp_ms" : 9000,
+    "trigger" : "Space"
+  },
+  {
+    "cursor_x" : 0.34899999999999998,
+    "cursor_y" : 1,
+    "file" : "interaction-7-00m09s000.png",
+    "index" : 7,
+    "timestamp" : 9,
+    "timestamp_ms" : 9000,
+    "trigger" : "Space"
+  },
+  {
+    "cursor_x" : 0.34899999999999998,
+    "cursor_y" : 1,
+    "file" : "interaction-8-00m10s000.png",
+    "index" : 8,
+    "timestamp" : 10,
+    "timestamp_ms" : 10000,
+    "trigger" : "Space"
+  },
+  {
+    "cursor_x" : 0.34899999999999998,
+    "cursor_y" : 1,
+    "file" : "interaction-9-00m10s000.png",
+    "index" : 9,
+    "timestamp" : 10,
+    "timestamp_ms" : 10000,
+    "trigger" : "Space"
+  },
+  {
+    "cursor_x" : 0.34899999999999998,
+    "cursor_y" : 1,
+    "file" : "interaction-10-00m12s000.png",
+    "index" : 10,
+    "timestamp" : 12,
+    "timestamp_ms" : 12000,
+    "trigger" : "Space"
+  }
+]
